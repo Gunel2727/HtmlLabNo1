@@ -1,0 +1,214 @@
+/* RESET & BASE STYLE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+  }
+  
+  body {
+    background-color: #f9fafb;
+    color: #222;
+    line-height: 1.6;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* HEADER AREA */
+  img:first-of-type {
+    width: 80px;
+    vertical-align: middle;
+  }
+  
+  img:nth-of-type(2),
+  img:nth-of-type(3) {
+    vertical-align: middle;
+    margin-left: 5px;
+  }
+  
+  h1 {
+    color: #006699;
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  /* HORIZONTAL LINES */
+  hr {
+    border: none;
+    border-top: 2px solid #ccc;
+    margin: 15px 0;
+  }
+  
+  /* SEARCH FORM */
+  form[action=""] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+  }
+  
+  input[type="text"] {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+  }
+  
+  button {
+    background-color: #006699;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background-color: #004d66;
+  }
+  
+  /* CONTENT STYLING */
+  p {
+    margin: 15px 0;
+    text-align: justify;
+  }
+  
+  a {
+    color: #005b9f;
+    text-decoration: none;
+  }
+  
+  a:hover {
+    text-decoration: underline;
+    color: #003d66;
+  }
+  
+  ul {
+    margin: 10px 0 10px 25px;
+  }
+  
+  li {
+    margin-bottom: 5px;
+  }
+  
+  /* INFOBOX & SIDEBAR */
+  div[style*="background-color:#d3d3d3"] {
+    background-color: #f0f0f0 !important;
+    border-radius: 8px;
+    padding: 15px;
+    margin-top: 20px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* RADIO INPUT GROUPS */
+  form input[type="radio"] {
+    margin-right: 5px;
+  }
+  
+  form label {
+    cursor: pointer;
+  }
+  
+  form + p {
+    font-weight: bold;
+    margin-top: 15px;
+  }
+  
+  /* MEDIA FILES & FLAGS */
+  img[alt=""] {
+    margin: 10px;
+  }
+  
+  audio {
+    width: 100%;
+    margin: 15px 0;
+  }
+  
+  /* INLINE FLAGS AND EMBLEMS */
+  p img {
+    vertical-align: middle;
+  }
+  
+  /* INFOBOX AT THE END */
+  div[style*="border: 1px solid black"] {
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.2);
+    padding: 10px;
+    margin-top: 25px;
+  }
+  
+  div[style*="border: 1px solid black"] ul li {
+    padding: 5px 0;
+    border-bottom: 1px solid #eee;
+  }
+  
+  div[style*="border: 1px solid black"] ul li:last-child {
+    border-bottom: none;
+  }
+  
+  /* FOOTER LINKS */
+  ul[style*="list-style-type: none; padding: 0; margin: 0;"] {
+    text-align: center;
+    margin-top: 25px;
+  }
+  
+  ul[style*="list-style-type: none; padding: 0; margin: 0;"] li {
+    display: inline-block !important;
+  }
+  
+  ul[style*="list-style-type: none; padding: 0; margin: 0;"] a {
+    color: #555;
+    font-size: 14px;
+    transition: 0.2s ease;
+  }
+  
+  ul[style*="list-style-type: none; padding: 0; margin: 0;"] a:hover {
+    color: #006699;
+    text-decoration: underline;
+  }
+  
+  /* FOOTER ICONS */
+  a[href*="wikimedia"], a[href*="mediawiki"] {
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+  }
+  
+  a[href*="wikimedia"] img,
+  a[href*="mediawiki"] img {
+    border: none;
+    transition: transform 0.3s;
+  }
+  
+  a[href*="wikimedia"] img:hover,
+  a[href*="mediawiki"] img:hover {
+    transform: scale(1.05);
+  }
+  
+  /* RESPONSIVE DESIGN */
+  @media (max-width: 768px) {
+    body {
+      padding: 10px;
+    }
+  
+    input[type="text"] {
+      width: 180px;
+    }
+  
+    div[style*="border: 1px solid black"] {
+      width: 100% !important;
+    }
+  
+    ul {
+      margin-left: 15px;
+    }
+  
+    h1 {
+      font-size: 1.6em;
+    }
+  }
+  
